@@ -1,0 +1,9 @@
+{
+  "brand": "BMW",
+  "model": "X5",
+  "modelYear": 2024,
+  "price": 5500000,
+  "fuelType": "Petrol",
+  "transmission": "Automatic",
+  "description": "Test car"
+}
